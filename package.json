@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-adeganery",
+  "version": "1.0.0",
+  "description": "Bot de pedidos automatico no WhatsApp",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luana100897/whatsapp-adeganery.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Luana100897/whatsapp-adeganery/issues"
+  },
+  "homepage": "https://github.com/Luana100897/whatsapp-adeganery#readme",
+  "dependencies": {
+    "axios": "^1.15.0",
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1"
+  }
+}
